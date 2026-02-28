@@ -1,0 +1,8 @@
+const ROLES = {
+  ADMIN: "ADMIN",
+  COMPANY_ADMIN: "COMPANY_ADMIN",
+  COMPANY_HR: "COMPANY_HR",
+  USER: "USER",
+};
+
+export default ROLES;
